@@ -57,7 +57,7 @@ lib/
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/dice-roller-flutter.git
+   git clone https://github.com/vishwa7800/Dice-Roller__App.git
    ```
 
 2. **Navigate to the project folder**:
